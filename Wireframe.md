@@ -1,1 +1,1 @@
-https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2F7r1UdPsaAjg8okueoNheZR%2F19%25ED%258C%2580-%25EB%25A9%2594%25EC%259D%25B8-4%25EC%25B0%25A8-%25EC%2588%2598%25EC%25A0%2595_%25EA%25B3%25B5%25EC%259C%25A0%3Fnode-id%3D0%253A1
+[Figma Wireframe](https://www.figma.com/embed?embed_host=notion&url=https%3A%2F%2Fwww.figma.com%2Ffile%2F7r1UdPsaAjg8okueoNheZR%2F19%25ED%258C%2580-%25EB%25A9%2594%25EC%259D%25B8-4%25EC%25B0%25A8-%25EC%2588%2598%25EC%25A0%2595_%25EA%25B3%25B5%25EC%259C%25A0%3Fnode-id%3D0%253A1)
