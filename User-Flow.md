@@ -1,1 +1,1 @@
-<img width="2144" alt="User Flow" src="https://user-images.githubusercontent.com/61264510/194766892-922b6bcd-5e55-4ecd-a83f-593798fb02f0.png">
+<img width="4032" alt="user flow" src="https://user-images.githubusercontent.com/103437860/194976753-4aa24565-12e9-4505-a195-bdf6d69ad98b.png">
